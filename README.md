@@ -43,6 +43,7 @@ Before the lecture, the solutions to the small in-class examples are left out; t
 | 8 | 18 Nov 2026 | [lecture 8](lecture_notebooks/scripting_lecture8_code_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/lecture_notebooks/scripting_lecture8_code_2627.ipynb) |
 | 9 | 25 Nov 2026 | [lecture 9](lecture_notebooks/scripting_lecture9_code_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/lecture_notebooks/scripting_lecture9_code_2627.ipynb) |
 | 10 | 2 Dec 2026 | [lecture 10](lecture_notebooks/scripting_lecture10_code_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/lecture_notebooks/scripting_lecture10_code_2627.ipynb) |
+| 11 | 9 Dec 2026 | [lecture 11](lecture_notebooks/scripting_lecture11_code_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/lecture_notebooks/scripting_lecture11_code_2627.ipynb) |
 
 ## Assignments
 
@@ -64,4 +65,4 @@ Optional, not graded. You may hand in on Toledo; a model solution is posted ther
 | 6 | [practical 6 solutions](solutions/scripting_practical6_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical6_2627_solutions.ipynb) |
 | 7 | [practical 7 solutions](solutions/scripting_practical7_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical7_2627_solutions.ipynb) |
 | 8 | [practical 8 solutions](solutions/scripting_practical8_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical8_2627_solutions.ipynb) |
-| 10 | [practical 10 solutions](solutions/scripting_practical10_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical10_2627_solutions.ipynb) |
+| 9 | [practical 9 solutions](solutions/scripting_practical9_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical9_2627_solutions.ipynb) |
