@@ -25,6 +25,7 @@ Solutions are added to the `solutions` folder after each practical session.
 | 7 | 18 Nov 2026 | [practical 7](practicals/scripting_practical7_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/practicals/scripting_practical7_2627.ipynb) |
 | 8 | 25 Nov 2026 | [practical 8](practicals/scripting_practical8_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/practicals/scripting_practical8_2627.ipynb) |
 | 9 | 2 Dec 2026 | [practical 9](practicals/scripting_practical9_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/practicals/scripting_practical9_2627.ipynb) |
+| 10 | 9 Dec 2026 | [practical 10](practicals/scripting_practical10_2627.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/practicals/scripting_practical10_2627.ipynb) |
 
 ## Lecture code-along notebooks
 
@@ -63,3 +64,4 @@ Optional, not graded. You may hand in on Toledo; a model solution is posted ther
 | 6 | [practical 6 solutions](solutions/scripting_practical6_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical6_2627_solutions.ipynb) |
 | 7 | [practical 7 solutions](solutions/scripting_practical7_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical7_2627_solutions.ipynb) |
 | 8 | [practical 8 solutions](solutions/scripting_practical8_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical8_2627_solutions.ipynb) |
+| 10 | [practical 10 solutions](solutions/scripting_practical10_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical10_2627_solutions.ipynb) |
