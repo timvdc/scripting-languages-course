@@ -28,6 +28,8 @@ notebook (`.ipynb`), run from top to bottom with the outputs included, plus the 
 to it. Use text cells and comments to explain what your code does and why. The notebook starts
 with a short statement on your use of AI tools (see below).
 
+The deadline is currently unchanged by the Toledo outage. Submit via Toledo when it is back online.
+
 There is no intermediate deadline.
 
 A project that is not handed in gives the score NA for the course.

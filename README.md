@@ -1,6 +1,6 @@
 # Scripting Languages (KU Leuven, 2026-2027)
 
-> **Note (last updated: 27 December 2026, 19:57).** This page aims to provide a full course archive because of the
+> **Note (last updated: 27 December 2026, 20:23).** This page aims to provide a full course archive because of the
 > Toledo outage. It has been reconstructed and is complete to the best of my ability. There may be
 > small, non-essential differences between the original Toledo course and this page. Toledo remains
 > authoritative.
@@ -13,7 +13,7 @@ solutions, project description and exam information. Announcements and submissio
 - [Lecture code-along notebooks](#lecture-code-along-notebooks)
 - [Assignments](#assignments)
 - [Solutions](#solutions)
-- [Project (6 ECTS)](project/README.md): description, evaluation criteria and datasets. Deadline: Tuesday 12 January 2027, 23:59
+- [Project (6 ECTS)](project/README.md): description, evaluation criteria and datasets. The deadline is currently unchanged: Tuesday 12 January 2027, 23:59, submitted via Toledo (when it is back online)
 - [Exam information](exam/README.md)
 
 ## How to use these notebooks
