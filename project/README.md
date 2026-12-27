@@ -30,8 +30,6 @@ with a short statement on your use of AI tools (see below).
 
 The deadline is currently unchanged by the Toledo outage. Submit via Toledo when it is back online.
 
-There is no intermediate deadline.
-
 A project that is not handed in gives the score NA for the course.
 
 ## Evaluation criteria
@@ -54,16 +52,11 @@ five aspects:
    the practical sessions: own or self-collected data, an own question, an additional technique,
    results that are checked?
 
-A complete, correct and tidy project with the standard methods of the course gets a good mark.
-The highest marks go to projects that check their results, use own or self-collected data, or
-apply techniques beyond the practicals.
-
 ## Statement on AI tools (required, no points)
 
 The notebook starts with one paragraph: which AI tools you used, for what (ideas, code,
 debugging, text), and what you checked yourself. Using such tools is allowed and is not
-penalised. Where your explanations contradict the code, the Programming score is based on what
-the explanations show you understood.
+penalised.
 
 ## Datasets
 
