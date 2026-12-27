@@ -1,5 +1,10 @@
 # Scripting Languages (KU Leuven, 2026-2027)
 
+> **Note (last updated: 27 December 2026, 19:56).** This page was extended into a full course archive because of the
+> Toledo outage. It has been reconstructed and is complete to the best of my ability. There may be
+> small, non-essential differences between the original Toledo course and this page. Toledo remains
+> authoritative.
+
 Course materials for *Scripting Languages* (H0P66A / G0W95B), Tim Van de Cruys: slides, notebooks,
 solutions, project description and exam information. Announcements and submissions are on Toledo.
 
