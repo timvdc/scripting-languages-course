@@ -1,7 +1,15 @@
 # Scripting Languages (KU Leuven, 2026-2027)
 
-Notebooks for the course *Scripting Languages* (H0P66A / G0W95B), Tim Van de Cruys.
-Slides, announcements and everything else are on Toledo.
+Course materials for *Scripting Languages* (H0P66A / G0W95B), Tim Van de Cruys: slides, notebooks,
+solutions, project description and exam information. Announcements and submissions are on Toledo.
+
+- [Lecture slides](#lecture-slides)
+- [Practical sessions](#practical-sessions)
+- [Lecture code-along notebooks](#lecture-code-along-notebooks)
+- [Assignments](#assignments)
+- [Solutions](#solutions)
+- [Project (6 ECTS)](project/README.md): description, evaluation criteria and datasets. Deadline: Tuesday 12 January 2027, 23:59
+- [Exam information](exam/README.md)
 
 ## How to use these notebooks
 
@@ -10,7 +18,26 @@ Slides, announcements and everything else are on Toledo.
 - **Jupyter on your own computer:** open the notebook on GitHub and use the download button
   (top right of the file view), then open the `.ipynb` file in Jupyter.
 
-Solutions are added to the `solutions` folder after each practical session.
+The solutions of all practical sessions are in the `solutions` folder.
+
+## Lecture slides
+
+| Lecture | Date | Slides |
+|---|---|---|
+| 1 | 23 Sep 2026 | [Introduction](slides/scripting_lecture1_2026.pdf) |
+| 2 | 30 Sep 2026 | [Values, variables, strings, and lists](slides/scripting_lecture2_2026.pdf) |
+| 3 | 7 Oct 2026 | [Conditions and repetition](slides/scripting_lecture3_2026.pdf) |
+| 4 | 14 Oct 2026 | [Functions, dictionaries, tuples](slides/scripting_lecture4_2026.pdf) |
+| 5 | 21 Oct 2026 | [Files, paths & modules](slides/scripting_lecture5_2026.pdf) |
+| 6 | 28 Oct 2026 | [Object-oriented programming](slides/scripting_lecture6_2026.pdf) |
+| 7 | 4 Nov 2026 | [Text processing, errors & exceptions](slides/scripting_lecture7_2026.pdf) |
+| 8 | 18 Nov 2026 | [Regular expressions](slides/scripting_lecture8_2026.pdf) |
+| 9 | 25 Nov 2026 | [Tabular data with pandas (part 1)](slides/scripting_lecture9_2026.pdf) |
+| 10 | 2 Dec 2026 | [Tabular data with pandas (part 2)](slides/scripting_lecture10_2026.pdf) |
+| 11 | 9 Dec 2026 | [Collecting data](slides/scripting_lecture11_2026.pdf) |
+| 12 | 16 Dec 2026 | [Applications and wrap-up](slides/scripting_lecture12_2026.pdf) |
+
+Reference book: [Python for Everybody](https://www.py4e.com/book) by Charles Severance, free to download.
 
 ## Practical sessions
 
@@ -32,7 +59,6 @@ Solutions are added to the `solutions` folder after each practical session.
 ## Lecture code-along notebooks
 
 The code examples of each lecture, to run yourself during or after class.
-Before the lecture, the solutions to the small in-class examples are left out; the full version replaces it after the lecture (same link).
 
 | Lecture | Date | Notebook | Colab |
 |---|---|---|---|
@@ -50,7 +76,7 @@ Before the lecture, the solutions to the small in-class examples are left out; t
 
 ## Assignments
 
-Optional, not graded. You may hand in on Toledo; a model solution is posted there after the deadline, and students who hand in may receive feedback.
+Optional, not graded. The deadline has passed; the model solution is in the table below under [Solutions](#solutions).
 
 | Assignment | Deadline | Notebook | Colab |
 |---|---|---|---|
@@ -72,3 +98,4 @@ Optional, not graded. You may hand in on Toledo; a model solution is posted ther
 | 10 | [practical 10 solutions](solutions/scripting_practical10_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical10_2627_solutions.ipynb) |
 | 11 | [practical 11 solutions](solutions/scripting_practical11_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_practical11_2627_solutions.ipynb) |
 | review | [review exercises solutions](solutions/scripting_review_exercises_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_review_exercises_2627_solutions.ipynb) |
+| assignment 1 | [assignment 1 solutions](solutions/scripting_assignment1_2627_solutions.ipynb) | [open in Colab](https://colab.research.google.com/github/timvdc/scripting-languages-course/blob/main/solutions/scripting_assignment1_2627_solutions.ipynb) |
